@@ -1,6 +1,3 @@
-# hotplug a volume with local-path-provisioner
-
-
 - Prepare a disk. Assume the disk on the host is `/dev/sdb` , we make a fs on it and mount to `/opt/ssd/local-path-provisioner`
     
     ```bash

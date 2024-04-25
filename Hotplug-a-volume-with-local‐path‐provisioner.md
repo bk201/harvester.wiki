@@ -8,23 +8,6 @@
     mount /dev/sdb1 /opt/ssd
     mkdir /opt/ssd/local-path-provisioner
     ```
-
-- Write a elemental cloud-init file to mount the SSD on boot.
-
-    Get the UUID of the partition.
-    ```
-    $ blkid /dev/sdb1
-    /dev/sda1: UUID="9c9d2cc4-8960-43ee-970e-fea43656efe1" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="f77686b9-3057-4d00-9628-41b2a68efc93"
-    ```
-
-    Create a file `/oem/91_mount.yaml` with the content:
-    ```yaml
-    name: Mount SSD
-    stages:
-      boot:
-      - commands:
-        - mount -U 9c9d2cc4-8960-43ee-970e-fea43656efe1 /opt/ssd
-    ```
     
 - Install local-path-provisioner
     
@@ -90,3 +73,6 @@
     
 - Create a VM
 - Use the GUI to attach the volume `local-path-pvc` to the VM.
+
+**TODO**
+- mount the device on boot

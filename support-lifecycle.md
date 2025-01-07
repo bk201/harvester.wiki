@@ -1,17 +1,20 @@
 ```mermaid
 ---
+---
 config:
   gantt:
     displayMode: compact
     tickInterval: 1month
     leftPadding: 120
-    axisFormat: '%m'
+    axisFormat: '%y/%m'
     barGap: 10
     sectionFontSize: 14
   theme: forest
 ---
 gantt
     title Harvester Prime Support Lifecycle
+    todayMarker off
+
     section Harvester 1.5   
         1.5.0           :active,b1, 2025-03-27, 1M
         1.5.1+1         :crit,b2, after b1, 6M
@@ -36,4 +39,7 @@ gantt
         2.13.0          :active,aaa1, 2025-11-30, 1M
         2.13.1+        :crit,aaa2, after aaa1, 6M
         2.13.x (maintenance support)          :done,after aaa2, 12M
+
+
+
 ```

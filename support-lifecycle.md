@@ -5,7 +5,7 @@ config:
     displayMode: compact
     tickInterval: 1month
     leftPadding: 120
-    axisFormat: '%Y/%m'
+    axisFormat: '%m'
     barGap: 10
     sectionFontSize: 14
   theme: forest
